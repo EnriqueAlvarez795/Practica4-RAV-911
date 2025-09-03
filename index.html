@@ -14,7 +14,8 @@
       <p>Contador: <span id="counter">0</span></p>
     </div>
     <div id="controls">
-      <button id="downloadMarker">Descargar Marcador</button>
+      <button id="downloadMarker">Descargar Marcador 1</button>
+      <button id="downloadMarker1">Descargar Marcador 2</button>
     </div>
   </div>
 
@@ -24,17 +25,34 @@
     renderer="antialias: true; alpha: true;"
     vr-mode-ui="enabled: false">
     <a-assets>
-      <a-asset-item id="characterModel" src="img/Animated Character Base.glb"></a-asset-item>
+      <a-asset-item id="characterModel" src="img/sample.glb"></a-asset-item>
+      <a-asset-item id="characterModel1" src="img/Man.glb"></a-asset-item>
     </a-assets>
-    <a-marker type="pattern" url="assets/makers/panda.patt" id="marker" emitevents="true" cursor="rayOrigin: mouse">
+    <a-marker type="pattern" url="assets/makers/alce.patt" id="marker" emitevents="true" cursor="rayOrigin: mouse">
       <a-entity id="animalModel"
                 gltf-model="#characterModel"
-                scale="0.5 0.5 0.5"
+                scale="0.001 0.001 0.001"
                 position="0 0 0"
-                rotation="0 180 0"
+                rotation="0 0 0"
                 animation="property: rotation; to: 0 540 0; loop: true; dur: 5000; easing: linear">
       </a-entity>
     </a-marker>
+
+
+
+  <a-assets>
+      <a-asset-item id="characterModel1" src="img/Man.glb"></a-asset-item>
+    </a-assets>
+    <a-marker type="pattern" url="assets/makers/ardilla.patt" id="marker1" emitevents="true" cursor="rayOrigin: mouse">
+      <a-entity id="animalModel1"
+                gltf-model="#characterModel1"
+                scale="0.8 0.8 0.8"
+                position="0 0 0"
+                rotation="0 0 0"
+                animation="property: rotation; to: 0 540 0; loop: true; dur: 5000; easing: linear">
+      </a-entity>
+    </a-marker>
+
     <a-entity camera></a-entity>
   </a-scene>
 
